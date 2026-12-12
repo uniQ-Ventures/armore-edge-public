@@ -53,7 +53,8 @@ each upstream project declares:
 
 Source for these libraries is available from their upstream projects and from
 the Ubuntu archive (https://packages.ubuntu.com) under the names above. It will
-also be provided on request to eng@armore.ai.
+also be provided on request to eng@armore.ai for at least three years from the date
+this release was distributed.
 
 ==============================================================================
 Electron 33.4.11 runtime (MIT) and Chromium
