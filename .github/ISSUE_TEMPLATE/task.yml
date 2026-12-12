@@ -46,7 +46,7 @@ body:
       options:
         - none
         - upstream-primitive
-        - patent
+        - ip-review
         - credentials
         - physical-witness
         - adversarial-review

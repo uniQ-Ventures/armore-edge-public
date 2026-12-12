@@ -21,6 +21,6 @@ Labels:  complexity:<S|M|L|XL>   gate:<...>   area:<...>
 
 **`Depends on` is load-bearing — "never nothing."** It stops the backlog becoming a wish list.
 
-**Gate taxonomy — exactly these eight:** `none` · `upstream-primitive` · `patent` · `credentials` · `physical-witness` · `adversarial-review` · `spend` · `operator-decision`. A gate is a sequencing label, not a parking space — gated tickets are still fully specced.
+**Gate taxonomy — exactly these eight:** `none` · `upstream-primitive` · `ip-review` · `credentials` · `physical-witness` · `adversarial-review` · `spend` · `operator-decision`. A gate is a sequencing label, not a parking space — gated tickets are still fully specced.
 
 The Task form enforces these fields (no time field); a CI Action flags time-framing and applies the `complexity:`/`gate:`/`area:` labels.
