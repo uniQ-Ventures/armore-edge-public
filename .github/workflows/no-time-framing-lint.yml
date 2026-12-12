@@ -59,7 +59,7 @@ jobs:
             const wanted = [];
             const cx = field('Complexity');
             if (cx && /^(S|M|L|XL)$/i.test(cx)) wanted.push(`complexity:${cx.toUpperCase()}`);
-            const GATES = ['none','upstream-primitive','patent','credentials','physical-witness','adversarial-review','spend','operator-decision'];
+            const GATES = ['none','upstream-primitive','ip-review','credentials','physical-witness','adversarial-review','spend','operator-decision'];
             const gate = field('Gate');
             if (gate && GATES.includes(gate.toLowerCase())) wanted.push(`gate:${gate.toLowerCase()}`);
             let area = field('Area');
